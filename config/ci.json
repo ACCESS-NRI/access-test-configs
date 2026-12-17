@@ -16,7 +16,7 @@
         }
     },
     "default": {
-        "model-config-tests-version": "226-profiling-package",
+        "model-config-tests-version": "main",
         "python-version": "3.11",
         "payu-version": "1.4.0"
     }
