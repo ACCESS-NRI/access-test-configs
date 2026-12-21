@@ -3,7 +3,11 @@ modules:
   use:
   - /g/data/vk83/modules
   - /g/data/vk83/software
+  - /g/data/vk83/prerelease/modules
   load:
+  - access-test/pr79-6
   - conda/analysis3
-  - access-test/2025.03.000
   - nco
+manifest:
+  reproduce:
+    exe: false
