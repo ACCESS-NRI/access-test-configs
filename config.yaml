@@ -1,8 +1,12 @@
 name: a cool config
 modules:
   load:
-  - access-test/2025.01.000
+  - access-test/pr79-6
   - something/2021.02.003
   use:
   - /g/data/vk83/modules
   - /g/data/vk83/software/modules
+  - /g/data/vk83/prerelease/modules
+manifest:
+  reproduce:
+    exe: false
